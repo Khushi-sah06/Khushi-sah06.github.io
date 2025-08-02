@@ -1,1 +1,319 @@
-<h1>Hello from Github</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Modules Design Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .portfolio {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .module-card {
+            border: 2px solid #e1e8ed;
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-color: #3498db;
+        }
+        
+        .module-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #3498db, #2ecc71);
+        }
+        
+        .module-type {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .module-title {
+            font-size: 1.4em;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .module-description {
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .module-features {
+            list-style: none;
+        }
+        
+        .module-features li {
+            padding: 5px 0;
+            color: #666;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .module-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        .framework {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+        
+        .framework h3 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        
+        .framework-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .framework-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border-left: 4px solid #3498db;
+        }
+        
+        .framework-item h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .framework-item p {
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .cta {
+            text-align: center;
+            margin-top: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #74b9ff, #0984e3);
+            border-radius: 15px;
+            color: white;
+        }
+        
+        .cta h3 {
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .cta p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .modules-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="portfolio">
+        <div class="header">
+            <h1>Learning Modules Design Portfolio</h1>
+            <p>Comprehensive collection of instructional design approaches for effective learning experiences</p>
+        </div>
+        
+        <div class="content">
+            <div class="modules-grid">
+                <div class="module-card">
+                    <div class="module-type">Interactive Digital</div>
+                    <div class="module-title">Self-Paced Online Course</div>
+                    <div class="module-description">Engaging multimedia learning with progress tracking, quizzes, and adaptive content delivery.</div>
+                    <ul class="module-features">
+                        <li>Video lessons with transcripts</li>
+                        <li>Interactive simulations</li>
+                        <li>Knowledge checks & assessments</li>
+                        <li>Progress dashboards</li>
+                        <li>Discussion forums</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-type">Blended Learning</div>
+                    <div class="module-title">Workshop + Digital Resources</div>
+                    <div class="module-description">Combines face-to-face instruction with online support materials and follow-up activities.</div>
+                    <ul class="module-features">
+                        <li>Pre-work assignments</li>
+                        <li>Interactive workshops</li>
+                        <li>Digital resource library</li>
+                        <li>Peer collaboration tools</li>
+                        <li>Post-session reinforcement</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-type">Microlearning</div>
+                    <div class="module-title">Bite-Sized Learning Nuggets</div>
+                    <div class="module-description">Short, focused learning sessions designed for busy schedules and mobile consumption.</div>
+                    <ul class="module-features">
+                        <li>5-minute learning segments</li>
+                        <li>Mobile-optimized content</li>
+                        <li>Just-in-time delivery</li>
+                        <li>Spaced repetition</li>
+                        <li>Gamification elements</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-type">Project-Based</div>
+                    <div class="module-title">Hands-On Learning Experience</div>
+                    <div class="module-description">Learning through real-world projects with mentorship and peer collaboration.</div>
+                    <ul class="module-features">
+                        <li>Real business challenges</li>
+                        <li>Team-based projects</li>
+                        <li>Expert mentorship</li>
+                        <li>Portfolio development</li>
+                        <li>Reflection & feedback loops</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-type">Competency-Based</div>
+                    <div class="module-title">Skills Mastery Program</div>
+                    <div class="module-description">Structured progression through skill levels with clear competency benchmarks.</div>
+                    <ul class="module-features">
+                        <li>Skill assessments</li>
+                        <li>Personalized learning paths</li>
+                        <li>Competency matrices</li>
+                        <li>Certification tracks</li>
+                        <li>Performance analytics</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-type">Social Learning</div>
+                    <div class="module-title">Community-Driven Learning</div>
+                    <div class="module-description">Leverages peer interaction, knowledge sharing, and collaborative problem-solving.</div>
+                    <ul class="module-features">
+                        <li>Learning communities</li>
+                        <li>Peer mentoring</li>
+                        <li>Knowledge sharing platforms</li>
+                        <li>Group challenges</li>
+                        <li>Expert Q&A sessions</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="framework">
+                <h3>Universal Learning Design Framework</h3>
+                <div class="framework-grid">
+                    <div class="framework-item">
+                        <h4>ANALYZE</h4>
+                        <p>Learner needs, context, and constraints</p>
+                    </div>
+                    <div class="framework-item">
+                        <h4>DESIGN</h4>
+                        <p>Learning objectives and assessment strategy</p>
+                    </div>
+                    <div class="framework-item">
+                        <h4>DEVELOP</h4>
+                        <p>Content, activities, and resources</p>
+                    </div>
+                    <div class="framework-item">
+                        <h4>IMPLEMENT</h4>
+                        <p>Deliver and facilitate learning experience</p>
+                    </div>
+                    <div class="framework-item">
+                        <h4>EVALUATE</h4>
+                        <p>Measure effectiveness and iterate</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta">
+                <h3>Ready to Build Your Learning Module?</h3>
+                <p>Choose the approach that best fits your learners' needs, context, and objectives. Each module type can be customized and combined for maximum impact.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
